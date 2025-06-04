@@ -67,6 +67,14 @@ Yes you certainly can! You will just need to add a compiler reference to `Assemb
 
 <details>
 <summary>
+<b>Does the compiled code run slowly?</b>
+</summary>
+Certainly not! When using the Mono backend in your game, compiled code will execute at the same speed as game code thanks to JIT. 
+If you are using IL2CPP with dotnow however, then in that case yes there will be a significant slow down, since the bytecode instructions are being emulated in software (In the same way that game console emulators are much slower than original hardware).
+</details>
+
+<details>
+<summary>
 <b>Are AppDomains supported?</b>
 </summary>
 
