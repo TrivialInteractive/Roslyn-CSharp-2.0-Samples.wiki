@@ -1,0 +1,3 @@
+Roslyn C# 2.0 is intended to be used in conjunction with [dotnow](https://github.com/scottyboy805/dotnow-interpreter) for IL2CPP platforms. With that in mind there is built in integration to make the process as simple as possible, meaning that you only need to change the compile method you use when setup to differentiate between Mono and IL2CPP execution.
+
+For a full setup guide, check out the dotnow wiki for [integration with Roslyn C# 2.0](https://github.com/scottyboy805/dotnow-interpreter/wiki/Roslyn-C%23-2.0-Integration).
